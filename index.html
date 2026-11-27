@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#061746">
-  <meta name="dashboard-version" content="2027.4-semua-3-sistem">
-  <meta name="description" content="Dashboard pautan penting murid Tahun 1 SK Sungai Tiram sesi 2027. Akses kehadiran, Sistem BMI dan Pembahagian Rumah Sukan serta tempahan baju sukan.">
+  <meta name="dashboard-version" content="2027.5-kehadiran-baju-bmi">
+  <meta name="description" content="Dashboard pautan penting murid Tahun 1 SK Sungai Tiram sesi 2027. Akses kehadiran, tempahan baju sukan serta Sistem BMI dan Pembahagian Rumah Sukan.">
   <title>Dashboard Tahun 1 SKST | Sesi 2027</title>
   <link rel="icon" href="data:,">
 <style>
@@ -288,11 +288,11 @@ h2 { font-style: italic; font-weight: 900; text-shadow: 0 3px 3px #001038; }
 }
 @media (min-width: 760px) and (max-width: 1099px) {
   .link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .uniform { grid-column: 1 / -1; }
-  .uniform h3 { min-height: 0; }
-  .uniform h3 br { display: none; }
-  .uniform h3 span::before { content: " "; }
-  .uniform .card-action { align-self: start; min-width: 285px; }
+  .bmi { grid-column: 1 / -1; }
+  .bmi h3 { min-height: 0; }
+  .bmi h3 br { display: none; }
+  .bmi h3 span::before { content: " "; }
+  .bmi .card-action { align-self: start; min-width: 285px; }
 }
 @media (max-width: 759px) {
   .link-grid { grid-template-columns: minmax(0, 1fr); gap: 25px; }
@@ -362,8 +362,8 @@ h2 { font-style: italic; font-weight: 900; text-shadow: 0 3px 3px #001038; }
 
   <nav class="quick-links" aria-label="Pautan terus ke tiga sistem Tahun 1">
     <a href="https://forms.gle/P19NkLAZNKZpZTB28" target="_blank" rel="noopener noreferrer">Kehadiran Murid</a>
-    <a href="https://educreatorsystem.github.io/sistembmidanrumahsukantahun1sesi2027/" target="_blank" rel="noopener noreferrer">BMI &amp; Rumah Sukan</a>
     <a class="quick-uniform" href="https://educreatorsystem.github.io/tempahanbajusukan2027/" target="_blank" rel="noopener noreferrer">Tempahan Baju Sukan</a>
+    <a href="https://educreatorsystem.github.io/sistembmidanrumahsukantahun1sesi2027/" target="_blank" rel="noopener noreferrer">BMI &amp; Rumah Sukan</a>
   </nav>
 
 
@@ -377,7 +377,7 @@ h2 { font-style: italic; font-weight: 900; text-shadow: 0 3px 3px #001038; }
           </div>
         </div>
         <div class="hero-ribbon"><span class="ribbon-stripes" aria-hidden="true"></span><p>SKST <span>•</span> SESI 2027</p></div>
-        <p class="hero-description">Urusan Tahun 1 kini lebih mudah.<br>Akses kehadiran, BMI, pembahagian rumah sukan dan tempahan baju sukan di satu tempat.</p>
+        <p class="hero-description">Urusan Tahun 1 kini lebih mudah.<br>Akses kehadiran, tempahan baju sukan, BMI dan pembahagian rumah sukan di satu tempat.</p>
       </div>
       <div class="hero-emblem" aria-hidden="true">
         <div class="emblem-orbit orbit-one"></div><div class="emblem-orbit orbit-two"></div>
@@ -408,19 +408,6 @@ h2 { font-style: italic; font-weight: 900; text-shadow: 0 3px 3px #001038; }
           <span class="card-action">Buka borang kehadiran <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><rect x="8" y="4" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 20H6a2 2 0 0 1-2-2V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
         </a>
 
-        <!-- PAUTAN BMI DAN RUMAH SUKAN: Tukar nilai href di bawah jika perlu. -->
-        <a class="link-card bmi" href="https://educreatorsystem.github.io/sistembmidanrumahsukantahun1sesi2027/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">
-          <div class="card-topline">
-            <span class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none"><path d="M24 39S7 29 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 11-17 21-17 21Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 24h7l3-7 5 14 3-7h6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <span class="card-category">KESIHATAN &amp; SUKAN</span>
-          </div>
-          <h3>Sistem BMI &amp;<br><span>Pembahagian Rumah Sukan</span></h3>
-          <p class="card-description">Isi tinggi dan berat serta akses pembahagian rumah sukan murid Tahun 1 sesi 2027.</p>
-          <span class="card-action">Buka sistem BMI &amp; rumah sukan <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><rect x="8" y="4" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 20H6a2 2 0 0 1-2-2V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        </a>
-
         <!-- PAUTAN TEMPAHAN BAJU SUKAN: Tukar nilai href di bawah jika perlu. -->
         <a id="tempahan-baju-sukan" class="link-card uniform" href="https://educreatorsystem.github.io/tempahanbajusukan2027/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">
           <div class="card-topline">
@@ -432,6 +419,19 @@ h2 { font-style: italic; font-weight: 900; text-shadow: 0 3px 3px #001038; }
           <h3>Tempahan<br><span>Baju Sukan</span></h3>
           <p class="card-description">Buat tempahan baju sukan untuk murid Tahun 1 bagi sesi 2027.</p>
           <span class="card-action">Buka tempahan baju sukan <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><rect x="8" y="4" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 20H6a2 2 0 0 1-2-2V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        </a>
+
+        <!-- PAUTAN BMI DAN RUMAH SUKAN: Tukar nilai href di bawah jika perlu. -->
+        <a class="link-card bmi" href="https://educreatorsystem.github.io/sistembmidanrumahsukantahun1sesi2027/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">
+          <div class="card-topline">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M24 39S7 29 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 11-17 21-17 21Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 24h7l3-7 5 14 3-7h6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="card-category">KESIHATAN &amp; SUKAN</span>
+          </div>
+          <h3>Sistem BMI &amp;<br><span>Pembahagian Rumah Sukan</span></h3>
+          <p class="card-description">Isi tinggi dan berat serta akses pembahagian rumah sukan murid Tahun 1 sesi 2027.</p>
+          <span class="card-action">Buka sistem BMI &amp; rumah sukan <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><rect x="8" y="4" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 20H6a2 2 0 0 1-2-2V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
         </a>
       </div>
 
