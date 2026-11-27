@@ -2,13 +2,15 @@ DASHBOARD TAHUN 1 SK SUNGAI TIRAM - SESI 2027
 ===========================================
 
 Pakej ini boleh terus digunakan untuk GitHub Pages.
-Tema: biru elektrik, merah, perak metalik dan kuning emas,
-mengikut poster contoh yang diberikan.
+Tema I-KEPS: biru elektrik, panel merah berkilat, tajuk perak
+dan emas serta kad putih seperti slaid bengkel rujukan.
+Pakej terkini: 3 pautan penting termasuk tempahan baju sukan.
 
 FAIL YANG DISERTAKAN
 -------------------
 index.html                 Halaman utama dashboard.
-style.css                  Reka bentuk dan paparan telefon.
+style.css                  Reka bentuk asas dan paparan telefon.
+theme-ikeps.css             Tema I-KEPS dan susunan 3 pautan.
 assets/lencana-skst.png     Lencana sekolah yang diberikan.
 PANDUAN.txt                Panduan ini.
 
@@ -24,6 +26,7 @@ CARA NAIK KE GITHUB
 4. Muat naik SEMUA kandungan pakej:
    - index.html
    - style.css
+   - theme-ikeps.css
    - folder assets (bersama lencana-skst.png)
    - PANDUAN.txt
 
@@ -53,7 +56,10 @@ https://forms.gle/P19NkLAZNKZpZTB28
 Sistem BMI & Pembahagian Rumah Sukan Tahun 1 SKST Sesi 2027:
 https://educreatorsystem.github.io/sistembmidanrumahsukantahun1sesi2027/
 
-Kedua-dua pautan dibuka dalam tab baharu.
+Tempahan baju sukan Tahun 1 sesi 2027:
+https://educreatorsystem.github.io/tempahanbajusukan2027/
+
+Ketiga-tiga pautan dibuka dalam tab baharu.
 
 CARA TUKAR PAUTAN KEMUDIAN
 -------------------------
@@ -80,7 +86,8 @@ MAKLUMAT RINGKAS
 
 JIKA PAPARAN TIDAK BETUL
 -----------------------
-Pastikan style.css dan folder assets turut dimuat naik.
+Pastikan style.css, theme-ikeps.css dan folder assets turut
+dimuat naik. Gantikan SEMUA fail lama dengan fail pakej ini.
 Semak huruf besar / kecil pada nama fail.
 Jika versi lama masih dipaparkan, refresh laman atau buka
 laman dalam tetingkap private / incognito.
