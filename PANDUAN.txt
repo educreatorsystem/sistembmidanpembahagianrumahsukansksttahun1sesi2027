@@ -1,0 +1,86 @@
+DASHBOARD TAHUN 1 SK SUNGAI TIRAM - SESI 2027
+===========================================
+
+Pakej ini boleh terus digunakan untuk GitHub Pages.
+Tema: biru elektrik, merah, perak metalik dan kuning emas,
+mengikut poster contoh yang diberikan.
+
+FAIL YANG DISERTAKAN
+-------------------
+index.html                 Halaman utama dashboard.
+style.css                  Reka bentuk dan paparan telefon.
+assets/lencana-skst.png     Lencana sekolah yang diberikan.
+PANDUAN.txt                Panduan ini.
+
+CARA NAIK KE GITHUB
+------------------
+1. Extract / unzip fail ZIP ini dahulu.
+
+2. Log masuk GitHub dan buka repository baharu atau sedia ada.
+   Cadangan nama: dashboard-tahun1-skst-2027
+
+3. Pilih Add file > Upload files.
+
+4. Muat naik SEMUA kandungan pakej:
+   - index.html
+   - style.css
+   - folder assets (bersama lencana-skst.png)
+   - PANDUAN.txt
+
+   PENTING: index.html mesti berada di bahagian paling luar
+   repository, bukan di dalam satu lagi folder.
+   Jangan upload fail ZIP sahaja.
+   Kekalkan nama folder assets dalam huruf kecil.
+
+5. Klik Commit changes.
+
+6. Buka Settings > Pages.
+
+7. Di bahagian Build and deployment:
+   Source: Deploy from a branch
+   Branch: main (atau branch tempat fail dimuat naik)
+   Folder: / (root)
+   Klik Save.
+
+8. Tunggu proses penerbitan selesai. Pautan laman akan
+   dipaparkan di Settings > Pages. Buka pautan tersebut.
+
+PAUTAN YANG TELAH DIMASUKKAN
+---------------------------
+Kehadiran murid:
+https://forms.gle/P19NkLAZNKZpZTB28
+
+Sistem BMI & Pembahagian Rumah Sukan Tahun 1 SKST Sesi 2027:
+https://educreatorsystem.github.io/sistembmidanrumahsukantahun1sesi2027/
+
+Kedua-dua pautan dibuka dalam tab baharu.
+
+CARA TUKAR PAUTAN KEMUDIAN
+-------------------------
+1. Buka index.html dalam GitHub.
+2. Klik ikon pensel / Edit.
+3. Cari URL lama yang ingin ditukar.
+4. Gantikan URL di dalam href="..." dengan URL baharu.
+5. Klik Commit changes dan tunggu laman dikemas kini.
+
+CARA TUKAR LENCANA
+-----------------
+Ganti fail assets/lencana-skst.png dengan lencana baharu.
+Kekalkan nama fail yang sama.
+
+MAKLUMAT RINGKAS
+----------------
+- Tiada pemasangan atau proses build diperlukan.
+- Tiada Code.gs diperlukan untuk dashboard ini.
+- Dashboard tidak menyimpan maklumat murid.
+- Pengisian data dibuat di sistem / borang yang dipautkan.
+- Tiada font, skrip atau pustaka luaran diperlukan.
+- Boleh dibuka pada telefon, tablet dan komputer.
+- Boleh diuji terus dengan membuka fail index.html.
+
+JIKA PAPARAN TIDAK BETUL
+-----------------------
+Pastikan style.css dan folder assets turut dimuat naik.
+Semak huruf besar / kecil pada nama fail.
+Jika versi lama masih dipaparkan, refresh laman atau buka
+laman dalam tetingkap private / incognito.
